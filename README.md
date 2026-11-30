@@ -1,6 +1,8 @@
 # Hi, I'm Manith
 
-I'm a data engineer working with AI. I like pipelines you can test and trace, and AI systems whose answers you can check.
+I'm an AI data engineer working with Python, SQL, dbt and DuckDB to build data pipelines that are tested and traceable. On top of that data, I build machine learning and AI applications: alert ranking with XGBoost, explanations with SHAP, experiment tracking with MLflow, and document question answering with RAG, using the OpenAI API and ChromaDB.
+
+I care about systems you can check. My AML triage project reconciles data between pipeline layers, tests for data leakage and records analyst decisions in an append-only audit log. My RAG tool instructs the model to answer only from the text it retrieves.
 
 ## Projects
 
